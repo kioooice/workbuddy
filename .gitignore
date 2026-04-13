@@ -1,0 +1,17 @@
+# 过滤系统文件
+binaries/
+plugins/
+extensions/
+connectors-marketplace/
+skills-marketplace/
+
+# 过滤临时文件
+*.db
+*.sqlite
+*.log
+*-history.json
+workspace-state.json
+
+# 过滤敏感配置（根据需要）
+# mcp.json
+# settings.json
